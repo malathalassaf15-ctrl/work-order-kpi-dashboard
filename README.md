@@ -5,8 +5,8 @@ assembly line and finds the bottleneck automatically.
 
 **Ordered → Kitted → Assembled → Tested → Packed → Shipped**
 
-![Overview](screenshots/overview.png)
-![Flow and bottleneck](screenshots/flow_bottleneck.png)
+![Overview](overview.png)
+![Flow and bottleneck](flow_bottleneck.png)
 
 ## What it shows
 
